@@ -82,10 +82,10 @@ button{
     color: rgb(239, 239, 239);
     background-color: #008f4c;
     font-size: larger;
-    margin-left: 260px;
-
+    margin-left: 700px;
+    border-radius: 20px;
+    border: 3px solid white;
 }
-
 
 
 footer{
